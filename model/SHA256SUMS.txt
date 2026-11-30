@@ -1,0 +1,3 @@
+ab8953eacefff5f0a005d8ec036979184e8d3039cae797fafc6b6d1cf1da9de2  best.pt
+f9f6ed5a8a99b44b8b617e7f8b9880fa253056a735f29723bad2fd5dfe07ea6a  phase1-casques.pt
+f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36  yolov8n-coco.pt

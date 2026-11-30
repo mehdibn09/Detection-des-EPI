@@ -1,0 +1,32 @@
+{
+  "kaggle": "andrewmvd/hard-hat-detection",
+  "sha256_archive": "aa5c80a85f9f4bd3b27e44256f8e36f9a32c53ee423132fa6cd5ea603781be62",
+  "seed": 42,
+  "archive_images": {
+    "images": 5000
+  },
+  "classes": [
+    "casque",
+    "personne"
+  ],
+  "partitions": {
+    "train": {
+      "images": 192,
+      "sans_objet_cible": 15,
+      "casque": 706,
+      "personne": 239
+    },
+    "val": {
+      "images": 96,
+      "sans_objet_cible": 9,
+      "casque": 383,
+      "personne": 94
+    },
+    "test": {
+      "images": 96,
+      "sans_objet_cible": 9,
+      "casque": 329,
+      "personne": 59
+    }
+  }
+}

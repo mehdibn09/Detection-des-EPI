@@ -1,0 +1,18 @@
+{
+  "stage": "construction-site-safety",
+  "classes": [
+    "casque",
+    "gilet",
+    "personne"
+  ],
+  "initialisation": "experiences\\runs\\phase1\\weights\\best.pt",
+  "donnees": "experiences\\datasets\\construction-site-safety\\data.yaml",
+  "epochs_demandees": 12,
+  "imgsz": 416,
+  "seed": 42,
+  "device": "0",
+  "torch": "2.5.1+cu118",
+  "gpu": "NVIDIA GeForce GTX 960M",
+  "couches_gelees": 0,
+  "transfert_explicite_classifieur_casque_personne": true
+}

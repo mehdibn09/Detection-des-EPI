@@ -1,0 +1,9 @@
+{
+  "train": "images/train",
+  "val": "images/val",
+  "test": "images/test",
+  "names": {
+    "0": "casque",
+    "1": "personne"
+  }
+}

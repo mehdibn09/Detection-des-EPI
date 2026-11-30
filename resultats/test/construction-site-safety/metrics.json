@@ -1,0 +1,41 @@
+{
+  "partition": "test",
+  "poids": "work\\runs\\phase2\\weights\\best.pt",
+  "jeu": "experiences\\datasets\\construction-site-safety\\data.yaml",
+  "imgsz": 416,
+  "cpu": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "threads": 4,
+  "torch": "2.5.1+cpu",
+  "ultralytics": "8.3.253",
+  "batch": 4,
+  "precision": 0.49667521156176536,
+  "rappel": 0.4354269383237311,
+  "map50": 0.44525215806045493,
+  "map50_95": 0.19916666819512768,
+  "par_classe": {
+    "casque": {
+      "precision": 0.7032806229290736,
+      "rappel": 0.52188778156743,
+      "ap50": 0.6031944785395122,
+      "ap50_95": 0.28404215270783767
+    },
+    "gilet": {
+      "precision": 0.3198970135203989,
+      "rappel": 0.4098360655737705,
+      "ap50": 0.40940231881294015,
+      "ap50_95": 0.19183191267882765
+    },
+    "personne": {
+      "precision": 0.46684799823582357,
+      "rappel": 0.3745569678299928,
+      "ap50": 0.32315967682891233,
+      "ap50_95": 0.12162593919871781
+    }
+  },
+  "temps_ms_par_image": {
+    "preprocess": 0.7832839446901171,
+    "inference": 50.80408024038246,
+    "loss": 0.00041852601700358925,
+    "postprocess": 3.4388444403669345
+  }
+}

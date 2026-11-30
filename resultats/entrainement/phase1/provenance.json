@@ -1,0 +1,17 @@
+{
+  "stage": "hard-hat-detection",
+  "classes": [
+    "casque",
+    "personne"
+  ],
+  "initialisation": "..\\..\\work\\yolov8n.pt",
+  "donnees": "..\\..\\work\\datasets\\hard-hat-detection\\data.yaml",
+  "epochs_demandees": 2,
+  "imgsz": 416,
+  "seed": 42,
+  "device": "cpu",
+  "torch": "2.5.1+cpu",
+  "gpu": null,
+  "couches_gelees": 10,
+  "transfert_explicite_classifieur_casque_personne": false
+}

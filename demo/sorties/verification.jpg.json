@@ -1,0 +1,71 @@
+{
+  "image": "verification.jpg",
+  "image_annotee": "verification.jpg.annotated.jpg",
+  "imgsz": 416,
+  "confiance_min": 0.25,
+  "detections": [
+    {
+      "classe": "personne",
+      "score": 0.6093355417251587,
+      "xyxy": [
+        4.871356964111328,
+        0.0,
+        447.52386474609375,
+        235.7826690673828
+      ]
+    },
+    {
+      "classe": "personne",
+      "score": 0.395432710647583,
+      "xyxy": [
+        174.26373291015625,
+        0.0,
+        639.9900512695312,
+        242.32521057128906
+      ]
+    }
+  ],
+  "personnes": [
+    {
+      "id": 1,
+      "detection": 0,
+      "equipements": {
+        "casque": {
+          "etat": "indéterminé",
+          "detection": null
+        },
+        "gilet": {
+          "etat": "non détecté",
+          "detection": null
+        }
+      },
+      "statut": "À vérifier"
+    },
+    {
+      "id": 2,
+      "detection": 1,
+      "equipements": {
+        "casque": {
+          "etat": "indéterminé",
+          "detection": null
+        },
+        "gilet": {
+          "etat": "indéterminé",
+          "detection": null
+        }
+      },
+      "statut": "Indéterminé"
+    }
+  ],
+  "statuts": {
+    "À vérifier": 1,
+    "Indéterminé": 1
+  },
+  "message": null,
+  "temps_ms": {
+    "preprocess": 2.466999925673008,
+    "inference": 96.65670013055205,
+    "postprocess": 1.6818000003695488,
+    "prediction_complete": 107.77810006402433
+  }
+}

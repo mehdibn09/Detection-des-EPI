@@ -1,0 +1,35 @@
+{
+  "partition": "test",
+  "poids": "work\\runs\\phase1\\weights\\best.pt",
+  "jeu": "experiences\\datasets\\hard-hat-detection\\data.yaml",
+  "imgsz": 416,
+  "cpu": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+  "threads": 4,
+  "torch": "2.5.1+cpu",
+  "ultralytics": "8.3.253",
+  "batch": 4,
+  "precision": 0.17212665577490943,
+  "rappel": 0.32486734325897687,
+  "map50": 0.16653250025527752,
+  "map50_95": 0.08008578456898066,
+  "par_classe": {
+    "casque": {
+      "precision": 0.3203778321726127,
+      "rappel": 0.48024316109422494,
+      "ap50": 0.32364709867161995,
+      "ap50_95": 0.15741901752430545
+    },
+    "personne": {
+      "precision": 0.023875479377206216,
+      "rappel": 0.1694915254237288,
+      "ap50": 0.009417901838935103,
+      "ap50_95": 0.0027525516136558885
+    }
+  },
+  "temps_ms_par_image": {
+    "preprocess": 0.9208802051337747,
+    "inference": 49.32419686762538,
+    "loss": 0.00044478899023185175,
+    "postprocess": 13.467897918114128
+  }
+}

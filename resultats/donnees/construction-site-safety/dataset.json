@@ -1,0 +1,38 @@
+{
+  "kaggle": "snehilsanyal/construction-site-safety-image-dataset-roboflow",
+  "sha256_archive": "f1acf02c7116a09cdbb2b3ace1ee9b597977c0eb0bd0025e8949f81091fb2a3d",
+  "seed": 42,
+  "archive_images": {
+    "test": 82,
+    "valid": 114,
+    "train": 2605
+  },
+  "classes": [
+    "casque",
+    "gilet",
+    "personne"
+  ],
+  "partitions": {
+    "train": {
+      "images": 506,
+      "sans_objet_cible": 13,
+      "gilet": 609,
+      "personne": 1925,
+      "casque": 606
+    },
+    "val": {
+      "images": 113,
+      "sans_objet_cible": 30,
+      "gilet": 40,
+      "personne": 165,
+      "casque": 78
+    },
+    "test": {
+      "images": 81,
+      "sans_objet_cible": 22,
+      "gilet": 61,
+      "casque": 109,
+      "personne": 173
+    }
+  }
+}

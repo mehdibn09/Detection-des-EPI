@@ -1,0 +1,60 @@
+{
+  "image": "experiences\\datasets\\construction-site-safety\\images\\val\\youtube-697_jpg.rf.950b34f23e196850ec51a4add2eeb840.jpg",
+  "poids": "experiences\\yolov8n.pt",
+  "entree_rgb_bchw": [
+    1,
+    3,
+    416,
+    416
+  ],
+  "couches": [
+    {
+      "couche": 4,
+      "module": "C2f",
+      "forme_bchw": [
+        1,
+        64,
+        52,
+        52
+      ],
+      "canaux_affiches": [
+        60,
+        23,
+        13,
+        53
+      ]
+    },
+    {
+      "couche": 6,
+      "module": "C2f",
+      "forme_bchw": [
+        1,
+        128,
+        26,
+        26
+      ],
+      "canaux_affiches": [
+        4,
+        65,
+        50,
+        117
+      ]
+    },
+    {
+      "couche": 9,
+      "module": "SPPF",
+      "forme_bchw": [
+        1,
+        256,
+        13,
+        13
+      ],
+      "canaux_affiches": [
+        164,
+        56,
+        187,
+        85
+      ]
+    }
+  ]
+}
