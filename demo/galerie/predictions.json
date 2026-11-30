@@ -1,0 +1,248 @@
+[
+  {
+    "image": "004063_jpg.rf.1b7cdc4035bcb24ef69b8798b444053e.jpg",
+    "image_annotee": "../sorties/conformite.jpg.annotated.jpg",
+    "imgsz": 416,
+    "confiance_min": 0.25,
+    "detections": [
+      {
+        "classe": "casque",
+        "score": 0.7006925344467163,
+        "xyxy": [
+          208.75198364257812,
+          277.1815185546875,
+          245.1082763671875,
+          322.2032775878906
+        ]
+      },
+      {
+        "classe": "gilet",
+        "score": 0.6585031151771545,
+        "xyxy": [
+          448.23675537109375,
+          425.1793518066406,
+          492.2513732910156,
+          518.5941162109375
+        ]
+      },
+      {
+        "classe": "casque",
+        "score": 0.6578345894813538,
+        "xyxy": [
+          457.8576965332031,
+          397.8383483886719,
+          483.5941467285156,
+          422.1893005371094
+        ]
+      },
+      {
+        "classe": "personne",
+        "score": 0.610568106174469,
+        "xyxy": [
+          439.89569091796875,
+          395.0065002441406,
+          494.8432922363281,
+          608.8453369140625
+        ]
+      },
+      {
+        "classe": "casque",
+        "score": 0.5892568230628967,
+        "xyxy": [
+          73.78890228271484,
+          217.42678833007812,
+          137.49171447753906,
+          284.9853820800781
+        ]
+      },
+      {
+        "classe": "casque",
+        "score": 0.43649283051490784,
+        "xyxy": [
+          512.2922973632812,
+          430.21881103515625,
+          529.7464599609375,
+          448.1550598144531
+        ]
+      },
+      {
+        "classe": "personne",
+        "score": 0.4209956228733063,
+        "xyxy": [
+          498.132568359375,
+          403.75860595703125,
+          549.95703125,
+          605.5341796875
+        ]
+      },
+      {
+        "classe": "personne",
+        "score": 0.40335771441459656,
+        "xyxy": [
+          182.4132537841797,
+          277.3119201660156,
+          277.49755859375,
+          589.6825561523438
+        ]
+      },
+      {
+        "classe": "gilet",
+        "score": 0.26817259192466736,
+        "xyxy": [
+          501.9681701660156,
+          431.92486572265625,
+          542.853271484375,
+          525.3641357421875
+        ]
+      }
+    ],
+    "personnes": [
+      {
+        "id": 1,
+        "detection": 3,
+        "equipements": {
+          "casque": {
+            "etat": "observé",
+            "detection": 2
+          },
+          "gilet": {
+            "etat": "observé",
+            "detection": 1
+          }
+        },
+        "statut": "Conforme visuellement"
+      },
+      {
+        "id": 2,
+        "detection": 6,
+        "equipements": {
+          "casque": {
+            "etat": "observé",
+            "detection": 5
+          },
+          "gilet": {
+            "etat": "observé",
+            "detection": 8
+          }
+        },
+        "statut": "Conforme visuellement"
+      },
+      {
+        "id": 3,
+        "detection": 7,
+        "equipements": {
+          "casque": {
+            "etat": "observé",
+            "detection": 0
+          },
+          "gilet": {
+            "etat": "non détecté",
+            "detection": null
+          }
+        },
+        "statut": "À vérifier"
+      }
+    ],
+    "statuts": {
+      "Conforme visuellement": 2,
+      "À vérifier": 1
+    },
+    "message": null,
+    "temps_ms": {
+      "preprocess": 2.225200179964304,
+      "inference": 60.7717998791486,
+      "postprocess": 1.515400130301714,
+      "prediction_complete": 71.50019984692335
+    }
+  },
+  {
+    "image": "youtube-192_jpg.rf.93bea040de8cd55f34ffb12f6ffe30b1.jpg",
+    "image_annotee": "a-verifier.jpg",
+    "imgsz": 416,
+    "confiance_min": 0.25,
+    "detections": [
+      {
+        "classe": "personne",
+        "score": 0.2545192837715149,
+        "xyxy": [
+          127.75790405273438,
+          116.93115997314453,
+          389.0239562988281,
+          637.4800415039062
+        ]
+      }
+    ],
+    "personnes": [
+      {
+        "id": 1,
+        "detection": 0,
+        "equipements": {
+          "casque": {
+            "etat": "non détecté",
+            "detection": null
+          },
+          "gilet": {
+            "etat": "non détecté",
+            "detection": null
+          }
+        },
+        "statut": "À vérifier"
+      }
+    ],
+    "statuts": {
+      "À vérifier": 1
+    },
+    "message": null,
+    "temps_ms": {
+      "preprocess": 2.1789001766592264,
+      "inference": 59.776300098747015,
+      "postprocess": 1.9237000960856676,
+      "prediction_complete": 70.90110005810857
+    }
+  },
+  {
+    "image": "youtube-472_jpg.rf.e9425ff40c0df2beeef70abbc2324956.jpg",
+    "image_annotee": "indetermine.jpg",
+    "imgsz": 416,
+    "confiance_min": 0.25,
+    "detections": [
+      {
+        "classe": "personne",
+        "score": 0.40729212760925293,
+        "xyxy": [
+          0.888812780380249,
+          0.0,
+          171.25157165527344,
+          301.0057067871094
+        ]
+      }
+    ],
+    "personnes": [
+      {
+        "id": 1,
+        "detection": 0,
+        "equipements": {
+          "casque": {
+            "etat": "indéterminé",
+            "detection": null
+          },
+          "gilet": {
+            "etat": "indéterminé",
+            "detection": null
+          }
+        },
+        "statut": "Indéterminé"
+      }
+    ],
+    "statuts": {
+      "Indéterminé": 1
+    },
+    "message": null,
+    "temps_ms": {
+      "preprocess": 2.117300173267722,
+      "inference": 58.869099942967296,
+      "postprocess": 1.4928001910448074,
+      "prediction_complete": 69.03700018301606
+    }
+  }
+]
